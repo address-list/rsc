@@ -3014,6 +3014,7 @@ putty.org
 pximg.net
 python.com.tw
 qbittorrent.org
+qgcmz.com
 qgirl.com.tw
 qi-gong.me
 qianbai.tw
@@ -4017,6 +4018,7 @@ vultryhw.com
 w-pool.com
 w3s.link
 waffle1999.com
+waifulabs.com
 wainao.me
 walletconnect.com
 walletconnect.org
