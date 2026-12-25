@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using Great Firewall Lists generator
-# Last modified: 2026-12-18 23:26:50 CST
+# Last modified: 2026-12-26 00:53:58 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
@@ -4080,6 +4080,7 @@ add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=we
 add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=weijingsheng.org
 add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=weiming.info
 add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=weisuo.ws
+add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=welib.gl
 add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=welt.de
 add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=wemigrate.org
 add type=FWD match-subdomain=yes forward-to=1.1.1.1 address-list=1.1.1.1 name=wengewang.org
